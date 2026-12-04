@@ -1,5 +1,5 @@
 def parse_input(input_text: str) -> tuple[list[str], set[tuple[int, int]]]:
-    lines = [line for line in input_text.split("\n") if line.strip()]
+    lines = [line.strip() for line in input_text.split("\n") if line.strip()]
     return lines, {(r, c) for r, line in enumerate(lines) for c, ch in enumerate(line) if ch == "#"}
 
 

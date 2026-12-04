@@ -3,7 +3,7 @@ from math import prod
 
 
 def parse_input(input_text: str) -> list[int]:
-    return [int(line) for line in input_text.split("\n") if line.strip()]
+    return [int(line.strip()) for line in input_text.split("\n") if line.strip()]
 
 
 def part1(input_data: list[int]) -> int:
