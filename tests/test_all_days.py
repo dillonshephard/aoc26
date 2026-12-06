@@ -87,3 +87,13 @@ def test_day_3(input_text, expected_result):
 )
 def test_day_4(input_text, expected_result):
     assert do_day(input_text, 4) == expected_result
+
+
+@pytest.mark.parametrize(
+    ("input_text", "expected_result"),
+    [
+        ("[9] [*9] [/2] [1->9] [oct] [bksp]", (4268, 35332647)),
+    ],
+)
+def test_day_5(input_text, expected_result):
+    assert do_day(input_text, 5) == expected_result

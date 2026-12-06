@@ -21,9 +21,9 @@ def min_instructions(barcode: str) -> int:
     return max(n, 1)  # failsafe. it shouldn't get here
 
 
-def part1(lines: list[str]) -> int:
-    return sum(min_instructions(line) for line in lines)
+def part1(input_data: list[str]) -> int:
+    return sum(min_instructions(line) for line in input_data)
 
 
-def part2(lines: list[str]) -> int:
-    return min_instructions("".join(lines))
+def part2(input_data: list[str]) -> int:
+    return min_instructions("".join(input_data))
